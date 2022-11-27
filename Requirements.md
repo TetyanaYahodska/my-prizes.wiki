@@ -1,4 +1,6 @@
-[Interface design](https://drive.google.com/file/d/1z6ShUwjFClwcV6DfrBMGOlxB_mYWQZ14/view?usp=share_link)This app is for children and parents, it can help to organize children, to make habits for doing needed work, and to make some schedule of good stuff. It will be an entertainment process for the achievement of goals written by children. It will be good practice for children to decide their tasks and goals.
+[Interface design](https://drive.google.com/file/d/1z6ShUwjFClwcV6DfrBMGOlxB_mYWQZ14/view?usp=share_link)
+
+This app is for children and parents, it can help to organize children, to make habits for doing needed work, and to make some schedule of good stuff. It will be an entertainment process for the achievement of goals written by children. It will be good practice for children to decide their tasks and goals.
 
 
 As an admin I want to have the possibility to add a new Task, edit, delete  and evaluate it. 
