@@ -42,16 +42,18 @@ For all text edit fields, we can type max 40 symbols, for all numbers fields onl
 * User CreateUser(User user)
 * User EditUser(User user, User id)
 * Boolean DeleteUser(User id)
+_________
 
 * Role GetRoleUser(User id)
 * Role SetRoleUser(Role role, User id)
+_______
 
 * Task[] FindAllTasks(filter, User id)
 * Task FindTaskById(Task id)
 * Task CreateTask(Task task)
 * Task UpdateTask(Task task, Task id)
 * Boolean DeleteTask(Task id)
-
+______
 
 * Goal[] FindAllGoals(filter, User id)
 * Goal FindGoalById(Goal id)
