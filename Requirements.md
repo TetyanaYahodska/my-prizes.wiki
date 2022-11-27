@@ -63,8 +63,8 @@ ______
 * UpdateGoal(Goal goal, Goal id)
 * Boolean DeleteGoal(Goal id)
 ______________
-* Prize[] FindAllGoals(filter, Prize id)
-* Prize FindGoalById(Prize id)
-* Prize CreateGoal(Prize prize)
+* Prize[] FindAllPrizes(filter, Prize id)
+* Prize FindPrizeById(Prize id)
+* Prize CreatePrize(Prize prize)
 * UpdatePrize(Prize ), Prize id)
 * Boolean DeletePrize(Prize id)
