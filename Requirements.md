@@ -32,10 +32,10 @@ For all text edit fields, we can type max 40 symbols, for all numbers fields onl
 
 ### **High level domain model:**
 1. User
-1. RoleUser
-1. Task
-1. Goal
-
+2. RoleUser
+3. Task
+4. Goal
+5. Prize
 
 ### **System operations:**
 
@@ -62,4 +62,9 @@ ______
 * Goal CreateGoal(Goal goal)
 * UpdateGoal(Goal goal, Goal id)
 * Boolean DeleteGoal(Goal id)
-
+______________
+* Prize[] FindAllGoals(filter, Prize id)
+* Prize FindGoalById(Prize id)
+* Prize CreateGoal(Prize prize)
+* UpdatePrize(Prize ), Prize id)
+* Boolean DeletePrize(Prize id)
